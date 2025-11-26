@@ -1,0 +1,536 @@
+[
+    {
+        "id": "75cd3f8679b17917",
+        "type": "tab",
+        "label": "Flow 2",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "4cda1e37cffba6df",
+        "type": "ui_group",
+        "name": "Environment Dashboard",
+        "tab": "",
+        "disp": true,
+        "width": 6,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "e28a44d06d2155fd",
+        "type": "ui_group",
+        "name": "Humidity Status",
+        "tab": "",
+        "disp": true,
+        "width": 6,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "7568ee95ab71d99e",
+        "type": "ui_tab",
+        "name": "Edge AI Dashboard",
+        "icon": "dashboard",
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "04236c9e857cb4aa",
+        "type": "ui_base",
+        "theme": {
+            "name": "theme-light",
+            "lightTheme": {
+                "default": "#0094CE",
+                "baseColor": "#0094CE",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": false
+            },
+            "darkTheme": {
+                "default": "#097479",
+                "baseColor": "#097479",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": false
+            },
+            "customTheme": {
+                "name": "Untitled Theme 1",
+                "default": "#4B7930",
+                "baseColor": "#4B7930",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+            },
+            "themeState": {
+                "base-color": {
+                    "default": "#0094CE",
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-titlebar-backgroundColor": {
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-backgroundColor": {
+                    "value": "#fafafa",
+                    "edited": false
+                },
+                "page-sidebar-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-textColor": {
+                    "value": "#1bbfff",
+                    "edited": false
+                },
+                "group-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "widget-textColor": {
+                    "value": "#111111",
+                    "edited": false
+                },
+                "widget-backgroundColor": {
+                    "value": "#0094ce",
+                    "edited": false
+                },
+                "widget-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "base-font": {
+                    "value": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+                }
+            },
+            "angularTheme": {
+                "primary": "indigo",
+                "accents": "blue",
+                "warn": "red",
+                "background": "grey",
+                "palette": "light"
+            }
+        },
+        "site": {
+            "name": "Node-RED Dashboard",
+            "hideToolbar": "false",
+            "allowSwipe": "false",
+            "lockMenu": "false",
+            "allowTempTheme": "true",
+            "dateFormat": "DD/MM/YYYY",
+            "sizes": {
+                "sx": 48,
+                "sy": 48,
+                "gx": 6,
+                "gy": 6,
+                "cx": 6,
+                "cy": 6,
+                "px": 0,
+                "py": 0
+            }
+        }
+    },
+    {
+        "id": "d3e816f445ee9f20",
+        "type": "ui_group",
+        "name": "Alert",
+        "tab": "7568ee95ab71d99e",
+        "order": 1,
+        "disp": true,
+        "width": 6,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "40fe61e444737c3f",
+        "type": "inject",
+        "z": "75cd3f8679b17917",
+        "name": "Simulated Temperrature Sensor",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "2",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "24",
+        "payloadType": "num",
+        "x": 380,
+        "y": 120,
+        "wires": [
+            [
+                "836e7d51a0e93537",
+                "2bab1d2ed0ec2324"
+            ]
+        ]
+    },
+    {
+        "id": "78b4f89b8f726f0b",
+        "type": "inject",
+        "z": "75cd3f8679b17917",
+        "name": "Simulated Temperrature Sensor",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "2",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "25",
+        "payloadType": "num",
+        "x": 380,
+        "y": 160,
+        "wires": [
+            [
+                "f4f67b755d7bd5b3",
+                "2bab1d2ed0ec2324"
+            ]
+        ]
+    },
+    {
+        "id": "49ca6b458a93dab1",
+        "type": "inject",
+        "z": "75cd3f8679b17917",
+        "name": "Simulated Temperrature Sensor",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "2",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "28",
+        "payloadType": "num",
+        "x": 380,
+        "y": 200,
+        "wires": [
+            [
+                "01bf3b8d03f9b486",
+                "2bab1d2ed0ec2324"
+            ]
+        ]
+    },
+    {
+        "id": "d858ae0b3819ab71",
+        "type": "inject",
+        "z": "75cd3f8679b17917",
+        "name": "Simulated Temperrature Sensor",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "2",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "30",
+        "payloadType": "num",
+        "x": 380,
+        "y": 240,
+        "wires": [
+            [
+                "27b86fe705dfe8c8",
+                "2bab1d2ed0ec2324"
+            ]
+        ]
+    },
+    {
+        "id": "3f63a8b4051c28df",
+        "type": "inject",
+        "z": "75cd3f8679b17917",
+        "name": "Simulated Motion Sensor",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "2",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "0",
+        "payloadType": "num",
+        "x": 440,
+        "y": 320,
+        "wires": [
+            [
+                "cee6919d2a30b283",
+                "2bab1d2ed0ec2324"
+            ]
+        ]
+    },
+    {
+        "id": "836e7d51a0e93537",
+        "type": "debug",
+        "z": "75cd3f8679b17917",
+        "name": "debug 1",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 660,
+        "y": 120,
+        "wires": []
+    },
+    {
+        "id": "f4f67b755d7bd5b3",
+        "type": "debug",
+        "z": "75cd3f8679b17917",
+        "name": "debug 2",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 660,
+        "y": 160,
+        "wires": []
+    },
+    {
+        "id": "01bf3b8d03f9b486",
+        "type": "debug",
+        "z": "75cd3f8679b17917",
+        "name": "debug 3",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 660,
+        "y": 200,
+        "wires": []
+    },
+    {
+        "id": "27b86fe705dfe8c8",
+        "type": "debug",
+        "z": "75cd3f8679b17917",
+        "name": "debug 4",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 660,
+        "y": 240,
+        "wires": []
+    },
+    {
+        "id": "cee6919d2a30b283",
+        "type": "debug",
+        "z": "75cd3f8679b17917",
+        "name": "debug 5",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 680,
+        "y": 320,
+        "wires": []
+    },
+    {
+        "id": "f15243861f58a7c6",
+        "type": "inject",
+        "z": "75cd3f8679b17917",
+        "name": "Simulated Motion Sensor",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "2",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "1",
+        "payloadType": "num",
+        "x": 440,
+        "y": 360,
+        "wires": [
+            [
+                "bca84a2c1810d4d1",
+                "2bab1d2ed0ec2324"
+            ]
+        ]
+    },
+    {
+        "id": "bca84a2c1810d4d1",
+        "type": "debug",
+        "z": "75cd3f8679b17917",
+        "name": "debug 6",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 680,
+        "y": 360,
+        "wires": []
+    },
+    {
+        "id": "590baf2216c5d0b2",
+        "type": "switch",
+        "z": "75cd3f8679b17917",
+        "name": "Edge Al Behavior Rule",
+        "property": "ALERT",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "eq",
+                "v": "priority",
+                "vt": "msg"
+            },
+            {
+                "t": "eq",
+                "v": "high_temp",
+                "vt": "msg"
+            },
+            {
+                "t": "eq",
+                "v": "motion",
+                "vt": "msg"
+            },
+            {
+                "t": "eq",
+                "v": "normal",
+                "vt": "msg"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 4,
+        "x": 240,
+        "y": 440,
+        "wires": [
+            [
+                "12b2f9765568d3cd"
+            ],
+            [
+                "12b2f9765568d3cd"
+            ],
+            [
+                "12b2f9765568d3cd"
+            ],
+            [
+                "12b2f9765568d3cd"
+            ]
+        ]
+    },
+    {
+        "id": "12b2f9765568d3cd",
+        "type": "function",
+        "z": "75cd3f8679b17917",
+        "name": "Check AI Conditions.",
+        "func": "let temperature = msg.payload.temperature;\nlet motion = msg.payload.motion;\n\n// Determine alert type\nif (temperature > 28 && motion == \"motion1\") {\n    msg.alert = \"priority\";   // Both conditions\n} else if (temperature > 28) {\n    msg.alert = \"high_temp\";  // High temperature only\n} else if (motion == \"motion1\") {\n    msg.alert = \"motion\";     // Motion only\n} else {\n    msg.alert = \"normal\";     // Normal\n}\n\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 500,
+        "y": 440,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "c71f04b34464e9a9",
+        "type": "ui_text_input",
+        "z": "75cd3f8679b17917",
+        "name": "",
+        "label": "Status",
+        "tooltip": "",
+        "group": "d3e816f445ee9f20",
+        "order": 0,
+        "width": 0,
+        "height": 0,
+        "passthru": true,
+        "mode": "text",
+        "delay": 300,
+        "topic": "alert",
+        "sendOnBlur": true,
+        "className": "",
+        "topicType": "msg",
+        "x": 390,
+        "y": 540,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "2bab1d2ed0ec2324",
+        "type": "http request",
+        "z": "75cd3f8679b17917",
+        "name": "",
+        "method": "POST",
+        "ret": "txt",
+        "paytoqs": "ignore",
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLSfriHCeLkWA_kximABIZAv2g_8ApFGfI0YxpA9HAsgaZld8wQ/viewform?usp=sharing&ouid=101066482285661550269",
+        "tls": "",
+        "persist": false,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "",
+        "senderr": false,
+        "headers": [],
+        "x": 530,
+        "y": 40,
+        "wires": [
+            [
+                "590baf2216c5d0b2"
+            ]
+        ]
+    }
+]
